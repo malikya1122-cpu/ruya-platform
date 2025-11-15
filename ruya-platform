@@ -1,0 +1,12 @@
+skill-platform/
+├─ app/                  ← ملفات الصفحات (page.jsx, layout.jsx, api, skills)
+├─ components/           ← الكمبوننتات (Header.jsx, SkillCard.jsx, UploadForm.jsx)
+├─ styles/               ← CSS (globals.css)
+├─ public/               ← صور المشروع (origami.jpg, logo.svg …)
+├─ package.json          ← معلومات المشروع والاعتمادات
+├─ tailwind.config.js    ← إعدادات Tailwind
+├─ postcss.config.js     ← إعدادات PostCSS
+├─ README.md             ← اختياري، توضيح المشروع
+├─ next.config.js        ← إعدادات Next.js
+└─ .gitignore            ← لاستثناء الملفات غير المهمة
+
